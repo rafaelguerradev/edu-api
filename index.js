@@ -24,6 +24,13 @@ app.get('/courses', (req, res) => {
   res.json({ courses });
 });
 
+app.get('/calc', (req, res) => {
+  const expr = req.query.expr || '2+2';
+  // Insecure eval
+  const result = eval(expr);
+  res.json({ result });
+});
+
 const PORT = process.env.PORT || 3000;
 
 if (require.main === module) {
