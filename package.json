@@ -1,0 +1,12 @@
+{
+  "name": "edu-api",
+  "version": "1.0.0",
+  "description": "EduAPI - API educacional base para pratica DevSecOps (GitHub Actions + SonarCloud)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
